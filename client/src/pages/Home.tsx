@@ -64,18 +64,14 @@ export default function Home() {
             </p>
           </div>
 
-          {/* Hero Image Placeholder */}
+          {/* Hero Image */}
             <div className="relative flex justify-center h-full">
-            <div className="absolute w-[150%] h-[150%] bg-gradient-to-br from-yellow-100/60 via-indigo-100/40 to-yellow-50/50 rounded-full blur-3xl"></div>
-            <div className="relative z-10 w-full h-96 bg-gradient-to-br from-indigo-200 via-yellow-100 to-indigo-100 rounded-3xl flex items-center justify-center shadow-2xl border-4 border-white overflow-hidden">
-              <div className="text-center space-y-6">
-                <div className="text-8xl">👨‍👩‍👧‍👦</div>
-                <div>
-                  <p className="text-2xl font-bold text-indigo-900">Connect with Family</p>
-                  <p className="text-indigo-700 font-semibold">Real conversations, real relationships</p>
-                </div>
-              </div>
-            </div>
+            <div className="absolute w-[150%] h-[150%] bg-gradient-to-br from-yellow-100/40 via-indigo-100/20 to-yellow-50/30 rounded-full blur-3xl"></div>
+            <img 
+              src="https://imgur.com/rb0Cs5k.png" 
+              alt="Eunice's Cantonese Academy" 
+              className="relative z-10 w-full h-96 object-cover rounded-3xl shadow-2xl border-4 border-white"
+            />
           </div>
         </div>
       </section>
@@ -297,21 +293,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Footer */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-indigo-900 text-white">
-        <div className="max-w-3xl mx-auto text-center space-y-6">
-          <h2 className="text-3xl md:text-4xl font-bold">Join the Founding Member Phase</h2>
-          <p className="text-lg text-yellow-100">
-            Be part of building something special. $59/month with lifetime grandfather pricing.
-          </p>
-          <Button
-            onClick={() => window.open("https://www.skool.com", "_blank")}
-            className="px-10 py-6 bg-yellow-300 text-indigo-900 font-bold rounded-xl hover:bg-yellow-400 transition-all text-lg"
-          >
-            Become a Founding Member
-          </Button>
-        </div>
-      </section>
+
 
       {/* Footer */}
       <footer className="bg-indigo-950 text-white py-8 px-4 sm:px-6 lg:px-8">
