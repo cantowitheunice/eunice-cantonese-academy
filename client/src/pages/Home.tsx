@@ -68,9 +68,9 @@ export default function Home() {
             <div className="relative flex justify-center">
             <div className="absolute w-[120%] h-[120%] bg-gradient-to-br from-yellow-100/30 via-indigo-100/20 to-yellow-50/20 rounded-full blur-3xl"></div>
             <img 
-              src="https://d2xsxph8kpxj0f.cloudfront.net/310419663032735944/6ApXhdNv8XJYzfDG9EVkJG/cantonese-hero-image-LVB25yyeAwTXoPaau8XbKi.webp" 
-              alt="Eunice's Cantonese Academy - Family Conversation" 
-              className="relative z-10 w-full max-w-xs rounded-2xl shadow-lg border-2 border-white object-contain"
+              src="https://i.imgur.com/rb0Cs5k.png" 
+              alt="Eunice's Cantonese Academy" 
+              className="relative z-10 w-full max-w-sm rounded-2xl shadow-lg border-2 border-white object-contain"
             />
           </div>
         </div>
