@@ -29,8 +29,8 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="pt-12 md:pt-24 pb-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 md:items-center">
-          <div className="space-y-6">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 md:items-center">
+          <div className="space-y-6 md:col-span-2">
             <div className="inline-block px-4 py-2 bg-yellow-100 text-indigo-900 font-semibold rounded-full text-sm">
               👋 Hi, I'm Eunice!
             </div>
@@ -65,12 +65,12 @@ export default function Home() {
           </div>
 
           {/* Hero Image */}
-            <div className="relative flex justify-center h-full">
-            <div className="absolute w-[150%] h-[150%] bg-gradient-to-br from-yellow-100/40 via-indigo-100/20 to-yellow-50/30 rounded-full blur-3xl"></div>
+            <div className="relative flex justify-center">
+            <div className="absolute w-[120%] h-[120%] bg-gradient-to-br from-yellow-100/30 via-indigo-100/20 to-yellow-50/20 rounded-full blur-3xl"></div>
             <img 
-              src="https://imgur.com/rb0Cs5k.png" 
-              alt="Eunice's Cantonese Academy" 
-              className="relative z-10 w-full h-96 object-cover rounded-3xl shadow-2xl border-4 border-white"
+              src="https://d2xsxph8kpxj0f.cloudfront.net/310419663032735944/6ApXhdNv8XJYzfDG9EVkJG/cantonese-hero-image-LVB25yyeAwTXoPaau8XbKi.webp" 
+              alt="Eunice's Cantonese Academy - Family Conversation" 
+              className="relative z-10 w-full max-w-xs rounded-2xl shadow-lg border-2 border-white object-contain"
             />
           </div>
         </div>
