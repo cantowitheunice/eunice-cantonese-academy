@@ -18,7 +18,7 @@ export default function Home() {
       {/* Navigation */}
       <nav className="sticky top-0 z-50 bg-[#FFFDF5]/95 backdrop-blur-sm border-b border-yellow-100">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
-          <div className="text-2xl font-bold text-indigo-900">Eunice's Academy</div>
+          <div className="text-2xl font-bold text-indigo-900">Eunice's Cantonese Academy</div>
           <div className="hidden md:flex gap-8 items-center">
             <a href="#features" className="text-indigo-900 hover:text-indigo-700 transition">Features</a>
             <a href="#faq" className="text-indigo-900 hover:text-indigo-700 transition">FAQ</a>
@@ -35,14 +35,14 @@ export default function Home() {
               👋 Hi, I'm Eunice!
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-indigo-900 leading-tight">
-              Master Authentic Cantonese to Connect with Your
+              Speak Cantonese Naturally with Your
               <span className="relative inline-block ml-2">
-                Partner's Family
+                Hong Kong Family
                 <span className="absolute bottom-2 left-0 w-full h-3 bg-yellow-300 -z-10"></span>
               </span>
             </h1>
             <p className="text-lg text-gray-700 leading-relaxed max-w-md">
-              Speak naturally with your Hong Kong in-laws. No reading required. Real conversations, real feedback, and a supportive community.
+              Real conversations with partners and family. Personal feedback from a native speaker, and a supportive community cheering you on.
             </p>
             <div className="pt-4 flex flex-col sm:flex-row gap-4">
               <Button
@@ -65,13 +65,13 @@ export default function Home() {
           </div>
 
           {/* Hero Image Placeholder */}
-          <div className="relative flex justify-center">
+            <div className="relative flex justify-center">
             <div className="absolute w-[120%] h-[120%] bg-yellow-100/40 rounded-full blur-3xl"></div>
             <div className="relative z-10 bg-gradient-to-br from-indigo-100 to-yellow-100 rounded-3xl aspect-square flex items-center justify-center shadow-2xl border-4 border-white">
               <div className="text-center">
-                <div className="text-6xl mb-4">🎓</div>
+                <div className="text-6xl mb-4">💬</div>
                 <p className="text-indigo-900 font-bold">Learn Cantonese</p>
-                <p className="text-sm text-indigo-700">With Real Feedback</p>
+                <p className="text-sm text-indigo-700">With Real Conversations</p>
               </div>
             </div>
           </div>
@@ -133,7 +133,7 @@ export default function Home() {
             <div className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-yellow-300">
               <BookOpen className="w-12 h-12 text-indigo-900 mb-4" />
               <h3 className="text-xl font-bold text-indigo-900 mb-3">Structured Video Courses</h3>
-              <p className="text-gray-700 mb-4">Learn at your own pace with 20 carefully designed modules covering everything from survival phrases to advanced conversations.</p>
+              <p className="text-gray-700 mb-4">Learn at your own pace with carefully designed modules covering everything from survival phrases to advanced conversations.</p>
               <ul className="space-y-2 text-sm text-gray-700">
                 <li>✓ From beginner to real conversations</li>
                 <li>✓ Real-life scenarios and applications</li>
@@ -143,10 +143,10 @@ export default function Home() {
 
             <div className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow border-t-4 border-indigo-900">
               <MessageCircle className="w-12 h-12 text-indigo-900 mb-4" />
-              <h3 className="text-xl font-bold text-indigo-900 mb-3">Live Sessions Every 2 Weeks</h3>
-              <p className="text-gray-700 mb-4">Practice real conversations with personal feedback. One week role-play, the next week get direct feedback on your pronunciation.</p>
+              <h3 className="text-xl font-bold text-indigo-900 mb-3">Live Practice Sessions</h3>
+              <p className="text-gray-700 mb-4">Practice real conversations with personal feedback from a native speaker. Sessions are recorded so you can learn at your own pace.</p>
               <ul className="space-y-2 text-sm text-gray-700">
-                <li>✓ 4 sessions per month</li>
+                <li>✓ Real conversation practice</li>
                 <li>✓ Global-friendly time zones</li>
                 <li>✓ Recorded for later viewing</li>
               </ul>
@@ -183,8 +183,8 @@ export default function Home() {
                 author: "Michael, USA"
               },
               {
-                quote: "I tried so many apps before this, but nothing felt real. Here we practice actual conversations. The Hot Seat sessions are invaluable.",
-                author: "Emma, Australia"
+                quote: "The community here is so supportive. Everyone's on the same journey, and Eunice's feedback has made such a difference in my confidence.",
+                author: "Jessica, Canada"
               }
             ].map((testimonial, idx) => (
               <div key={idx} className="bg-white p-6 rounded-xl shadow-md border-l-4 border-yellow-300">
@@ -237,10 +237,10 @@ export default function Home() {
       <section id="lead" className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-yellow-50 to-indigo-50">
         <div className="max-w-2xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-indigo-900 mb-4 text-center">
-            Ready to Start Your Journey?
+            Ready to Join the Founding Member Phase?
           </h2>
           <p className="text-lg text-gray-700 text-center mb-8">
-            Get the 100 Essential Cantonese Phrases for Family Gatherings
+            Be part of something special. Limited founding members with lifetime grandfather pricing.
           </p>
 
           {!submitted ? (
@@ -271,24 +271,24 @@ export default function Home() {
                 type="submit"
                 className="w-full px-6 py-4 bg-yellow-300 text-indigo-900 font-bold rounded-lg hover:bg-yellow-400 transition-all text-base"
               >
-                Get the Free Guide
+                Become a Founding Member
               </Button>
               <p className="text-xs text-gray-600 text-center">
-                We'll send you the guide + updates about the Founding Member Phase. No spam, ever.
+                $59/month with lifetime grandfather pricing for founding members.
               </p>
             </form>
           ) : (
             <div className="bg-white p-8 rounded-2xl shadow-lg text-center space-y-4">
               <div className="text-5xl">✓</div>
-              <h3 className="text-2xl font-bold text-indigo-900">Check Your Email!</h3>
+              <h3 className="text-2xl font-bold text-indigo-900">Welcome to the Academy!</h3>
               <p className="text-gray-700">
-                I've sent you the 100 Essential Cantonese Phrases guide. While you wait, join our free community on Skool to meet other learners.
+                You're now a founding member. Check your email for access details and next steps. Get ready to start your Cantonese journey!
               </p>
               <Button
                 onClick={() => window.open("https://www.skool.com", "_blank")}
                 className="px-8 py-4 bg-indigo-900 text-white font-bold rounded-lg hover:bg-indigo-800 transition-all"
               >
-                Join Our Free Community
+                Join Our Community
               </Button>
             </div>
           )}
