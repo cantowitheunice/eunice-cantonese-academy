@@ -37,7 +37,7 @@ export default function Home() {
             <h1 className="text-4xl md:text-5xl font-bold text-indigo-900 leading-tight">
               Speak Cantonese Naturally with Your
               <span className="relative inline-block ml-2">
-                Hong Kong Family
+                Partner and Family
                 <span className="absolute bottom-2 left-0 w-full h-3 bg-yellow-300 -z-10"></span>
               </span>
             </h1>
@@ -65,13 +65,15 @@ export default function Home() {
           </div>
 
           {/* Hero Image Placeholder */}
-            <div className="relative flex justify-center">
-            <div className="absolute w-[120%] h-[120%] bg-yellow-100/40 rounded-full blur-3xl"></div>
-            <div className="relative z-10 bg-gradient-to-br from-indigo-100 to-yellow-100 rounded-3xl aspect-square flex items-center justify-center shadow-2xl border-4 border-white">
-              <div className="text-center">
-                <div className="text-6xl mb-4">💬</div>
-                <p className="text-indigo-900 font-bold">Learn Cantonese</p>
-                <p className="text-sm text-indigo-700">With Real Conversations</p>
+            <div className="relative flex justify-center h-full">
+            <div className="absolute w-[150%] h-[150%] bg-gradient-to-br from-yellow-100/60 via-indigo-100/40 to-yellow-50/50 rounded-full blur-3xl"></div>
+            <div className="relative z-10 w-full h-96 bg-gradient-to-br from-indigo-200 via-yellow-100 to-indigo-100 rounded-3xl flex items-center justify-center shadow-2xl border-4 border-white overflow-hidden">
+              <div className="text-center space-y-6">
+                <div className="text-8xl">👨‍👩‍👧‍👦</div>
+                <div>
+                  <p className="text-2xl font-bold text-indigo-900">Connect with Family</p>
+                  <p className="text-indigo-700 font-semibold">Real conversations, real relationships</p>
+                </div>
               </div>
             </div>
           </div>
@@ -179,11 +181,11 @@ export default function Home() {
                 author: "Sarah, UK"
               },
               {
-                quote: "The best part is how supportive everyone is. We celebrate each other's wins and Eunice's feedback is incredibly helpful.",
+                quote: "The video courses are so well-structured and easy to follow. I can learn at my own pace and actually understand how Cantonese works, not just memorize phrases.",
                 author: "Michael, USA"
               },
               {
-                quote: "The community here is so supportive. Everyone's on the same journey, and Eunice's feedback has made such a difference in my confidence.",
+                quote: "What I love most is how practical and handy everything is. The lessons are useful for real conversations, and I can revisit them anytime I need a refresher.",
                 author: "Jessica, Canada"
               }
             ].map((testimonial, idx) => (
@@ -271,24 +273,24 @@ export default function Home() {
                 type="submit"
                 className="w-full px-6 py-4 bg-yellow-300 text-indigo-900 font-bold rounded-lg hover:bg-yellow-400 transition-all text-base"
               >
-                Become a Founding Member
+                Join the Community
               </Button>
               <p className="text-xs text-gray-600 text-center">
-                $59/month with lifetime grandfather pricing for founding members.
+                We'll add you to our community and keep you updated.
               </p>
             </form>
           ) : (
             <div className="bg-white p-8 rounded-2xl shadow-lg text-center space-y-4">
               <div className="text-5xl">✓</div>
-              <h3 className="text-2xl font-bold text-indigo-900">Welcome to the Academy!</h3>
-              <p className="text-gray-700">
-                You're now a founding member. Check your email for access details and next steps. Get ready to start your Cantonese journey!
+              <h3 className="text-2xl font-bold text-indigo-900">Thanks for Joining!</h3>
+              <p className="text-gray-700 mb-6">
+                We've sent you a confirmation email. Join our Skool community now to connect with other learners and stay updated on new courses.
               </p>
               <Button
                 onClick={() => window.open("https://www.skool.com", "_blank")}
-                className="px-8 py-4 bg-indigo-900 text-white font-bold rounded-lg hover:bg-indigo-800 transition-all"
+                className="w-full px-8 py-4 bg-indigo-900 text-white font-bold rounded-lg hover:bg-indigo-800 transition-all text-base"
               >
-                Join Our Community
+                Go to Skool Community →
               </Button>
             </div>
           )}
